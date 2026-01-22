@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-background: #0f1923;
+  --color-foreground: #ece8e1;
+
+  --color-success-xp: #00FF94;
+  --color-alert-danger: #ff4655;
+  --color-epic-quant: #ff4655;
+
+  --color-card: #1a1f24;
+  --color-card-foreground: #ece8e1;
+  --color-popover: #1a1f24;
+  --color-popover-foreground: #ece8e1;
+  --color-primary: #ff4655;
+  --color-primary-foreground: #ece8e1;
+  --color-secondary: #00FF94;
+  --color-secondary-foreground: #0f1923;
+  --color-muted: #1a1f24;
+  --color-muted-foreground: #768390;
+  --color-accent: #ff4655;
+  --color-accent-foreground: #ece8e1;
+  --color-destructive: #ff4655;
+  --color-destructive-foreground: #ece8e1;
+  --color-border: #2d333b;
+  --color-input: #2d333b;
+  --color-ring: #ff4655;
+  --color-chart-1: #ff4655;
+  --color-chart-2: #00FF94;
+  --color-chart-3: #ff4655;
+  --color-chart-4: #F0E68C;
+  --color-chart-5: #FFD700;
+  --radius: 0rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer components {
+  .card-surface {
+    @apply bg-card/80 backdrop-blur-sm border border-border;
+  }
+
+  .section-title {
+    @apply text-[11px] font-bold uppercase tracking-[0.2em] text-muted-foreground;
+  }
+
+  .accent-bar {
+    @apply w-1 h-full bg-primary absolute left-0 top-0;
+  }
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #2d333b;
+  border-radius: 2px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #444c56;
+}
